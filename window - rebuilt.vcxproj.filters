@@ -1,0 +1,235 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="Resource Files">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="shaders">
+      <UniqueIdentifier>{4b7770c0-533b-4bdd-96c1-e23c96f18de7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="RenderCore">
+      <UniqueIdentifier>{d41fe73d-e6bb-40f6-b94b-7bb86370ae6e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="+">
+      <UniqueIdentifier>{69a56699-175b-4d5e-92a2-ba1647958d7d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="RenderCore\PipeLine">
+      <UniqueIdentifier>{7a1cf298-ea16-45bd-95a3-735cf764854a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="World">
+      <UniqueIdentifier>{b1073f72-55b9-4c6e-b555-f3725ac54224}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="RenderCore\Mesher">
+      <UniqueIdentifier>{943fd506-d655-4967-a30b-ad3c7fa7364c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="shaders\BG">
+      <UniqueIdentifier>{e127ece3-2361-4159-87ea-194b074bd86f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="shaders\PipeLine">
+      <UniqueIdentifier>{45855cd9-39b3-4f1d-88ee-e8830f8e9abc}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="shaders\Compute Shader">
+      <UniqueIdentifier>{fdd5a67d-8181-407c-bd85-3bab3098fb10}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="RenderCore\compute">
+      <UniqueIdentifier>{8d137207-f5b7-477d-8733-88d3135fc909}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="Graphics.h">
+      <Filter>RenderCore</Filter>
+    </ClCompile>
+    <ClCompile Include="Graphics.cpp">
+      <Filter>RenderCore</Filter>
+    </ClCompile>
+    <ClCompile Include="NibWin.cpp">
+      <Filter>RenderCore</Filter>
+    </ClCompile>
+    <ClCompile Include="Keyboard.cpp">
+      <Filter>+</Filter>
+    </ClCompile>
+    <ClCompile Include="Mouse.cpp">
+      <Filter>+</Filter>
+    </ClCompile>
+    <ClCompile Include="Timer.cpp">
+      <Filter>+</Filter>
+    </ClCompile>
+    <ClCompile Include="BacePipeLine.cpp">
+      <Filter>RenderCore\PipeLine</Filter>
+    </ClCompile>
+    <ClCompile Include="app.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="WinMain.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="VertexBuffer.cpp">
+      <Filter>RenderCore\PipeLine</Filter>
+    </ClCompile>
+    <ClCompile Include="Error.cpp">
+      <Filter>+</Filter>
+    </ClCompile>
+    <ClCompile Include="IndexBuffer.cpp">
+      <Filter>RenderCore\PipeLine</Filter>
+    </ClCompile>
+    <ClCompile Include="ConstBuffer.cpp">
+      <Filter>RenderCore\PipeLine</Filter>
+    </ClCompile>
+    <ClCompile Include="Shaders.cpp">
+      <Filter>RenderCore\PipeLine</Filter>
+    </ClCompile>
+    <ClCompile Include="shadererror.h">
+      <Filter>+</Filter>
+    </ClCompile>
+    <ClCompile Include="Player.h">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Player.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="PipeLine.cpp">
+      <Filter>RenderCore\PipeLine</Filter>
+    </ClCompile>
+    <ClCompile Include="Texture.cpp">
+      <Filter>+</Filter>
+    </ClCompile>
+    <ClCompile Include="Byte.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="win.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Keyboard.h">
+      <Filter>+</Filter>
+    </ClInclude>
+    <ClInclude Include="Mouse.h">
+      <Filter>+</Filter>
+    </ClInclude>
+    <ClInclude Include="Timer.h">
+      <Filter>+</Filter>
+    </ClInclude>
+    <ClInclude Include="BacePipeLine.h">
+      <Filter>RenderCore\PipeLine</Filter>
+    </ClInclude>
+    <ClInclude Include="app.h">
+      <Filter>Source Files</Filter>
+    </ClInclude>
+    <ClInclude Include="VertexBuffer.h">
+      <Filter>RenderCore\PipeLine</Filter>
+    </ClInclude>
+    <ClInclude Include="Error.h">
+      <Filter>+</Filter>
+    </ClInclude>
+    <ClInclude Include="IndexBuffer.h">
+      <Filter>RenderCore\PipeLine</Filter>
+    </ClInclude>
+    <ClInclude Include="ConstBuffer.h">
+      <Filter>RenderCore\PipeLine</Filter>
+    </ClInclude>
+    <ClInclude Include="Shaders.h">
+      <Filter>RenderCore\PipeLine</Filter>
+    </ClInclude>
+    <ClInclude Include="Chunk.h">
+      <Filter>World</Filter>
+    </ClInclude>
+    <ClInclude Include="SimpleCulledMesher.h">
+      <Filter>RenderCore\Mesher</Filter>
+    </ClInclude>
+    <ClInclude Include="NibWin.h">
+      <Filter>RenderCore</Filter>
+    </ClInclude>
+    <ClInclude Include="stb_image.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="resource.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="resource1.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="resource2.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="resource3.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="PipeLine.h">
+      <Filter>RenderCore\PipeLine</Filter>
+    </ClInclude>
+    <ClInclude Include="Texture.h">
+      <Filter>+</Filter>
+    </ClInclude>
+    <ClInclude Include="BackgroundPipeline.h">
+      <Filter>+</Filter>
+    </ClInclude>
+    <ClInclude Include="Byte.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <FxCompile Include="BGVertexShader.hlsl">
+      <Filter>shaders\BG</Filter>
+    </FxCompile>
+    <FxCompile Include="BGPixelshader.hlsl">
+      <Filter>shaders\BG</Filter>
+    </FxCompile>
+    <FxCompile Include="GeometryShader.hlsl">
+      <Filter>shaders\PipeLine</Filter>
+    </FxCompile>
+    <FxCompile Include="PixelShader.hlsl">
+      <Filter>shaders\PipeLine</Filter>
+    </FxCompile>
+    <FxCompile Include="VertexShader.hlsl">
+      <Filter>shaders\PipeLine</Filter>
+    </FxCompile>
+    <FxCompile Include="FaceCulling.hlsl">
+      <Filter>shaders\Compute Shader</Filter>
+    </FxCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <Text Include="out.txt">
+      <Filter>Resource Files</Filter>
+    </Text>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="world.bin">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="BGPixelshader.cso">
+      <Filter>shaders\BG</Filter>
+    </None>
+    <None Include="BGVertexShader.cso">
+      <Filter>shaders\BG</Filter>
+    </None>
+    <None Include="GeometryShader.cso">
+      <Filter>shaders\PipeLine</Filter>
+    </None>
+    <None Include="PixelShader.cso">
+      <Filter>shaders\PipeLine</Filter>
+    </None>
+    <None Include="VertexShader.cso">
+      <Filter>shaders\PipeLine</Filter>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="Resource.rc">
+      <Filter>Resource Files</Filter>
+    </ResourceCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <Image Include="walter.ico">
+      <Filter>Resource Files</Filter>
+    </Image>
+  </ItemGroup>
+</Project>
